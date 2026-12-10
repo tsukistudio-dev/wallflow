@@ -1,0 +1,13 @@
+*.iml
+.gradle/
+local.properties
+.idea/
+build/
+app/build/
+wallflow-release.jks
+*.jks
+*.keystore
+captures/
+.externalNativeBuild
+.cxx
+*.tar.gz

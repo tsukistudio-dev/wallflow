@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">WallFlow</string>
+    <string name="wallpaper_service_label">WallFlow Live Wallpaper</string>
+    <string name="wallpaper_description">Live video, animated and shader wallpapers from your own library.</string>
+</resources>

@@ -1,0 +1,4 @@
+-keep class com.tsuki.wallflow.data.** { *; }
+-keepclassmembers class com.tsuki.wallflow.data.** { *; }
+-keep class com.tsuki.wallflow.wallpaper.** { *; }
+-dontwarn org.jetbrains.annotations.**
