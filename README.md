@@ -47,8 +47,15 @@ Toolchain used for the delivered APK: AGP 8.5.2, Gradle 8.7, Kotlin 2.0.21, comp
 
 ## Building a release APK
 
-`app/build.gradle` has a release signing config (keystore `wallflow-release.jks`, alias `wallflow`) and R8 with
-resource shrinking. R8 needs more RAM than a 2 GB build machine has; on this machine `minifyReleaseWithR8` kills the
+`app/build.gradle` has a release signing config and R8 with resource shrinking. The keystore is **not** in this repo:
+create your own and put these keys in `local.properties` (gitignored):
+
+```
+WALLFLOW_STORE_FILE=your-keystore.jks
+WALLFLOW_STORE_PASSWORD=...
+WALLFLOW_KEY_ALIAS=...
+WALLFLOW_KEY_PASSWORD=...
+``` R8 needs more RAM than a 2 GB build machine has; on this machine `minifyReleaseWithR8` kills the
 Gradle daemon. Build the release on a machine with at least 4 GB (or in CI).
 
 ## Verified so far
